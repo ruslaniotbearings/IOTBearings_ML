@@ -1,0 +1,25 @@
+{
+  "window_size": 1000,
+  "sampling_rate": 12000,
+  "augmentation_factor": 10,
+  "total_samples": 4800,
+  "training_samples": 3840,
+  "test_samples": 960,
+  "augmentation_techniques": [
+    "Gaussian Noise",
+    "Time Shift",
+    "Amplitude Scaling",
+    "Time Warping",
+    "White Noise",
+    "Crop & Pad",
+    "Impulse Noise"
+  ],
+  "metrics": {
+    "accuracy": 0.9979166666666667,
+    "precision": 0.9986111111111111,
+    "recall": 0.9986111111111111,
+    "f1_score": 0.9986111111111111
+  },
+  "training_time": 0.49215245246887207,
+  "augmentation_time": 5.587385416030884
+}
